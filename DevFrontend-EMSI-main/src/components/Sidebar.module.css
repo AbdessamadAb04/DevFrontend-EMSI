@@ -1,0 +1,35 @@
+.sidebar {
+  background: #f4f5f7;
+  border-right: 1px solid #ddd;
+  transition: width 0.3s;
+  padding: 1rem;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.open {
+  width: 250px;
+}
+.closed {
+  width: 0;
+  padding: 0;
+  border: none;
+}
+.title {
+  margin-bottom: 1rem;
+  font-size: 14px;
+  color: #5e6c84;
+}
+.list {
+  list-style: none;
+}
+.item {
+  padding: 0.5rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
